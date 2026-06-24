@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 07</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1080px; overflow:hidden; background:#f1e2d1; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1080px; overflow:hidden; color:var(--wine); }
+
+  .topbar { position:absolute; top:64px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: var(--wine); }
+  .wm { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; }
+
+  /* Three-row manifesto with clear vertical rhythm */
+  .row { position:absolute; left:64px; right:64px; display:flex; align-items:baseline; gap:32px; }
+  .row .num { font-family:'Bowlby One SC'; font-size:90px; line-height:1; color: var(--crimson); }
+  .row .word { font-family:'Bowlby One SC'; font-size:96px; line-height:0.95; color: var(--wine); letter-spacing:-0.02em; white-space:nowrap; }
+  .row .accent { color: var(--crimson); }
+  .row .meta { font-family:'Inter'; font-size:13px; letter-spacing:.32em; text-transform:uppercase; color:#54292a; max-width:300px; line-height:1.55; margin-left:auto; }
+
+  .r1 { top:200px; }
+  .r2 { top:430px; }
+  .r3 { top:660px; }
+
+  .divider { position:absolute; left:64px; right:64px; height:1px; background: rgba(84,26,26,.18); }
+  .d1 { top:390px; }
+  .d2 { top:620px; }
+  .d3 { top:850px; }
+
+  .star { position:absolute; font-family:'Bowlby One SC'; color: var(--crimson); }
+  .s-tl { top:170px; right:80px; font-size:50px; opacity:.7; }
+  .s-br { bottom:155px; right:80px; font-size:64px; }
+
+  .footer { position:absolute; left:64px; right:64px; bottom:64px; display:flex; justify-content:space-between; align-items:flex-end; }
+  .footer .lede { max-width:540px; font-family:'Inter'; font-size:17px; line-height:1.55; color:#3a1e1e; }
+  .footer .meta-r { text-align:right; font-family:'Inter'; font-size:11px; letter-spacing:.32em; text-transform:uppercase; color:var(--wine); line-height:1.8; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>Manifesto · No. 07</div>
+    </div>
+
+    <div class="star s-tl">★</div>
+
+    <div class="row r1"><span class="num">01</span><span class="word">Listen <span class="accent">first.</span></span></div>
+    <div class="divider d1"></div>
+    <div class="row r2"><span class="num">02</span><span class="word">Decide <span class="accent">locally.</span></span></div>
+    <div class="divider d2"></div>
+    <div class="row r3"><span class="num">03</span><span class="word">Show <span class="accent">up.</span></span></div>
+    <div class="divider d3"></div>
+
+    <div class="star s-br">★</div>
+
+    <div class="footer">
+      <p class="lede">
+        Lorem ipsum dolor sit amet — three commitments, kept every Saturday.
+      </p>
+      <div class="meta-r">The Three Rules<br/>2026 Cycle</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 08</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1080px; overflow:hidden; background:#0e0606; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1080px; overflow:hidden; color:var(--cream); }
+
+  .photo {
+    position:absolute; inset:0;
+    background-image:url('https://images.unsplash.com/photo-1494172961521-33799ddd43a5?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover; background-position:center;
+  }
+  .photo::after {
+    content:""; position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(84,26,26,.4) 0%, rgba(84,26,26,.55) 45%, rgba(14,6,6,.92) 100%);
+  }
+  .vignette { position:absolute; inset:0; background: radial-gradient(circle at 50% 30%, transparent 30%, rgba(0,0,0,.45) 80%); pointer-events:none; }
+
+  .top { position:absolute; top:64px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.8); }
+  .wm { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; color:var(--cream); }
+
+  .stack { position:absolute; left:64px; right:64px; bottom:230px; font-family:'Bowlby One SC'; line-height:0.92; letter-spacing:-0.02em; }
+  .stack .l { font-size:180px; color:var(--cream); display:block; }
+  .stack .accent { color: var(--crimson); }
+
+  .lede { position:absolute; left:64px; right:64px; bottom:130px; font-family:'Inter'; font-size:18px; line-height:1.55; color: rgba(241,226,209,.85); max-width:760px; }
+  .footer { position:absolute; left:64px; right:64px; bottom:60px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:10px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.6); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="photo"></div>
+    <div class="vignette"></div>
+
+    <div class="top">
+      <div class="wm">VOX·AMERICA</div>
+      <div>The Cycle · 2026</div>
+    </div>
+
+    <div class="stack">
+      <span class="l">The voice</span>
+      <span class="l accent">that built</span>
+      <span class="l">America.</span>
+    </div>
+
+    <p class="lede">
+      Lorem ipsum dolor sit amet — neighbors, families, veterans, small business owners
+      organized for the country we love.
+    </p>
+
+    <div class="footer">
+      <span>Hero Mark · No. 08</span>
+      <span>Voice of the People</span>
+    </div>
+  </div>
+</body>
+</html>

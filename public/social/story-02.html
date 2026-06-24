@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 02</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#541a1a; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden; color:var(--cream); background:var(--wine); }
+
+  .grid-bg { position:absolute; inset:0; opacity:.08; background-image: linear-gradient(rgba(241,226,209,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(241,226,209,.6) 1px, transparent 1px); background-size:108px 108px; pointer-events:none; }
+  .radial { position:absolute; inset:0; background: radial-gradient(circle at 50% 25%, rgba(241,226,209,.16), transparent 55%); pointer-events:none; }
+
+  .topbar { position:absolute; top:90px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:12px; letter-spacing:.4em; text-transform:uppercase; color: rgba(241,226,209,.78); }
+  .wm { font-family:'Bowlby One SC'; font-size:20px; letter-spacing:.04em; color:var(--cream); }
+
+  .pre { position:absolute; left:0; right:0; top:560px; text-align:center; font-family:'Inter'; font-weight:500; font-size:18px; letter-spacing:.46em; text-transform:uppercase; color: var(--crimson); }
+
+  .figure { position:absolute; left:0; right:0; top:660px; text-align:center; font-family:'Bowlby One SC'; font-size:240px; line-height:0.92; letter-spacing:-0.02em; color: var(--cream); }
+  .figure .plus { color: var(--crimson); }
+
+  .label { position:absolute; left:0; right:0; top:1080px; text-align:center; font-family:'Bowlby One SC'; font-size:64px; line-height:1; color: var(--cream); letter-spacing:0.02em; }
+
+  .stars { position:absolute; left:0; right:0; bottom:380px; display:flex; justify-content:center; gap:24px; color: var(--crimson); font-family:'Bowlby One SC'; font-size:48px; }
+  .stars .ln { display:inline-block; width:80px; height:1px; background: rgba(241,226,209,.4); vertical-align:middle; }
+
+  .body { position:absolute; left:90px; right:90px; bottom:200px; font-family:'Inter'; font-size:24px; line-height:1.55; color: rgba(241,226,209,.85); text-align:center; max-width:760px; margin:0 auto; }
+  .footer { position:absolute; left:64px; right:64px; bottom:90px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:12px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.5); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="radial"></div>
+    <div class="grid-bg"></div>
+
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>Impact · 02</div>
+    </div>
+
+    <div class="pre">Active members</div>
+    <div class="figure">42,150<span class="plus">+</span></div>
+    <div class="label">Neighbors, organized.</div>
+
+    <div class="stars"><span>★</span><span class="ln"></span><span>★</span><span class="ln"></span><span>★</span></div>
+
+    <p class="body">
+      Lorem ipsum dolor sit amet — across 120+ counties and growing every week.
+      One porch light at a time.
+    </p>
+
+    <div class="footer">
+      <span>2026 Cycle</span>
+      <span>Voice of the People</span>
+    </div>
+  </div>
+</body>
+</html>

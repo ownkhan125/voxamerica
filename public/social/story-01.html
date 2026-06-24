@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 01</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#f1e2d1; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden; color:var(--wine); background:var(--cream); }
+
+  .topbar { position:absolute; top:80px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:12px; letter-spacing:.4em; text-transform:uppercase; }
+  .wm { font-family:'Bowlby One SC'; font-size:20px; letter-spacing:.04em; color:var(--wine); }
+
+  .stack { position:absolute; left:64px; right:64px; top:300px; font-family:'Bowlby One SC'; line-height:0.92; letter-spacing:-0.02em; }
+  .stack .row { display:block; font-size:200px; color:var(--wine); }
+  .stack .accent { color: var(--crimson); }
+
+  .underline { position:absolute; left:64px; top:1350px; width:240px; height:2px; background:var(--crimson); }
+  .body { position:absolute; left:64px; right:64px; top:1400px; font-family:'Inter'; font-size:26px; line-height:1.5; color:#3a1e1e; max-width:840px; }
+
+  .stars { position:absolute; left:64px; bottom:200px; display:flex; gap:18px; color: var(--crimson); font-family:'Bowlby One SC'; font-size:40px; }
+  .footer { position:absolute; left:64px; right:64px; bottom:90px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:12px; letter-spacing:.36em; text-transform:uppercase; color: var(--wine); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>Stories · 01</div>
+    </div>
+
+    <div class="stack">
+      <span class="row">We</span>
+      <span class="row">listen</span>
+      <span class="row accent">first.</span>
+      <span class="row">Then we</span>
+      <span class="row accent">act.</span>
+    </div>
+
+    <div class="underline"></div>
+    <p class="body">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit — five precincts,
+      1,200 doors, three weeks of conversation. The work, told plainly.
+    </p>
+
+    <div class="stars">★ ★ ★</div>
+    <div class="footer">
+      <span>Manifesto Vol. 01</span>
+      <span>Voice of the People</span>
+    </div>
+  </div>
+</body>
+</html>

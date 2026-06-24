@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 10</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#0e0606; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden;
+    background: radial-gradient(ellipse at 50% 35%, #2d0e0e 0%, #0e0606 70%);
+    color:var(--cream); }
+
+  .frame { position:absolute; inset:60px; border:1px solid rgba(241,226,209,.18); border-radius:18px; pointer-events:none; }
+  .corner { position:absolute; width:34px; height:34px; border:2px solid var(--crimson); }
+  .corner.tl { top:72px; left:72px; border-right:0; border-bottom:0; }
+  .corner.tr { top:72px; right:72px; border-left:0; border-bottom:0; }
+  .corner.bl { bottom:72px; left:72px; border-right:0; border-top:0; }
+  .corner.br { bottom:72px; right:72px; border-left:0; border-top:0; }
+
+  .stars { position:absolute; top:230px; left:50%; transform:translateX(-50%); display:flex; gap:24px; color: var(--crimson); font-family:'Bowlby One SC'; font-size:38px; letter-spacing:.18em; }
+
+  .center { position:absolute; top:50%; left:50%; transform:translate(-50%,-58%); text-align:center; width:100%; }
+  .center .vox { font-family:'Bowlby One SC'; font-size:240px; line-height:0.86; color: var(--cream); letter-spacing:-0.01em; }
+  .center .dot { color: var(--crimson); }
+  .center .america { font-family:'Bowlby One SC'; font-size:170px; line-height:0.86; color: var(--cream); margin-top:24px; }
+  .center .sub { margin-top:80px; font-family:'Inter'; font-weight:500; font-size:22px; letter-spacing:.5em; text-transform:uppercase; color: rgba(241,226,209,.7); }
+
+  .closing { position:absolute; left:64px; right:64px; bottom:340px; text-align:center; font-family:'Bowlby One SC'; font-size:80px; line-height:1; color: var(--cream); }
+  .closing em { color: var(--crimson); font-style:normal; display:block; margin-top:14px; }
+
+  .body { position:absolute; left:120px; right:120px; bottom:230px; text-align:center; font-family:'Inter'; font-size:20px; line-height:1.55; color: rgba(241,226,209,.75); max-width:720px; margin: 0 auto; }
+  .footer { position:absolute; left:64px; right:64px; bottom:120px; text-align:center; font-family:'Inter'; font-size:12px; letter-spacing:.46em; text-transform:uppercase; color: rgba(241,226,209,.5); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="frame"></div>
+    <div class="corner tl"></div><div class="corner tr"></div>
+    <div class="corner bl"></div><div class="corner br"></div>
+
+    <div class="stars">★ ★ ★</div>
+
+    <div class="center">
+      <div class="vox">VOX<span class="dot">·</span></div>
+      <div class="america">AMERICA</div>
+      <div class="sub">Voice of the People</div>
+    </div>
+
+    <div class="closing">
+      One country.<em>One voice.</em>
+    </div>
+
+    <p class="body">
+      Lorem ipsum dolor sit amet — neighbors, families, veterans, organized for the
+      country we love.
+    </p>
+
+    <div class="footer">Est. 1776 · Made in America · 2026 Cycle</div>
+  </div>
+</body>
+</html>

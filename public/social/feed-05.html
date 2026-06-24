@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 05</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1080px; overflow:hidden; background:#faf3ea; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; --paper:#faf3ea; }
+  .canvas { position:relative; width:1080px; height:1080px; overflow:hidden; background:var(--paper); color:var(--wine); }
+
+  .topbar { position:absolute; top:64px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: var(--wine); }
+  .wm { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; color:var(--wine); }
+
+  .quote-mark {
+    position:absolute; top:90px; left:30px; font-family:'Bowlby One SC'; font-size:440px; line-height:1; color: var(--crimson); opacity:.13;
+  }
+
+  .quote {
+    position:absolute; left:120px; right:80px; top:240px; font-family:'Bowlby One SC';
+    font-size:58px; line-height:1.08; letter-spacing:-0.01em; color: var(--wine);
+    max-width:860px;
+  }
+  .quote em { font-style:normal; color: var(--crimson); }
+
+  .body {
+    position:absolute; left:120px; right:80px; bottom:230px; font-family:'Inter'; font-size:20px; line-height:1.55; color:#3a1e1e; max-width:760px;
+  }
+
+  .author {
+    position:absolute; left:120px; bottom:90px; display:flex; align-items:center; gap:18px;
+  }
+  .author .av {
+    width:64px; height:64px; border-radius:999px; overflow:hidden;
+    background:url('https://images.unsplash.com/photo-1573497019418-b400bb3ab074?q=80&w=400&auto=format&fit=crop') center/cover;
+    border: 1px solid rgba(84,26,26,.25);
+  }
+  .author .name { font-family:'Bowlby One SC'; font-size:18px; color: var(--wine); }
+  .author .role { font-family:'Inter'; font-size:11px; letter-spacing:.32em; text-transform:uppercase; color: #54292a; margin-top:4px; }
+
+  .signature { position:absolute; right:64px; bottom:90px; text-align:right; font-family:'Inter'; font-size:10px; letter-spacing:.36em; text-transform:uppercase; color:var(--wine); line-height:1.7; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>Voices · No. 05</div>
+    </div>
+
+    <div class="quote-mark">"</div>
+
+    <p class="quote">Lorem ipsum dolor sit amet, consectetur — a place where my voice <em>actually goes somewhere.</em></p>
+
+    <p class="body">
+      Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+      veniam — neighbors organized, neighbors heard.
+    </p>
+
+    <div class="author">
+      <div class="av"></div>
+      <div>
+        <div class="name">Eleanor M.</div>
+        <div class="role">Small Business Owner · Coquille</div>
+      </div>
+    </div>
+
+    <div class="signature">
+      The Voices Series<br/>2026 · Volume V
+    </div>
+  </div>
+</body>
+</html>

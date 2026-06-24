@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; background: #541a1a; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position: relative; width: 1080px; height: 1080px; background: #541a1a; overflow: hidden; color:var(--cream); }
+
+  .grid-bg {
+    position:absolute; inset:0; opacity:.08; pointer-events:none;
+    background-image:
+      linear-gradient(rgba(241,226,209,.6) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(241,226,209,.6) 1px, transparent 1px);
+    background-size:108px 108px;
+  }
+  .radial { position:absolute; inset:0; background: radial-gradient(circle at 20% 25%, rgba(241,226,209,.18), transparent 60%); pointer-events:none; }
+
+  .top-row { position:absolute; top:80px; left:80px; right:80px; display:flex; align-items:center; justify-content:space-between; font-family:'Inter'; font-size:11px; letter-spacing:.44em; text-transform:uppercase; color:rgba(241,226,209,.78); }
+  .top-row .ln { width:80px; height:1px; background: rgba(241,226,209,.45); }
+
+  .label { position:absolute; left:80px; top:280px; font-family:'Inter'; font-weight:500; font-size:13px; letter-spacing:.4em; text-transform:uppercase; color:var(--cream); display:flex; align-items:center; gap:16px; }
+  .label .dot { width:8px; height:8px; border-radius:999px; background: var(--crimson); }
+
+  .figure { position:absolute; left:80px; right:80px; top:340px; font-family:'Bowlby One SC'; font-size:220px; line-height:0.9; letter-spacing:-0.03em; color:var(--cream); white-space:nowrap; }
+  .figure .plus { color: var(--crimson); }
+
+  .footer { position:absolute; left:80px; right:80px; bottom:80px; display:flex; align-items:flex-end; justify-content:space-between; }
+  .footer .lede { max-width:520px; font-family:'Inter'; font-size:21px; line-height:1.5; color:rgba(241,226,209,.86); }
+  .footer .marks { text-align:right; font-family:'Inter'; font-size:10px; letter-spacing:.36em; text-transform:uppercase; color:rgba(241,226,209,.7); line-height:1.9; }
+  .footer .marks .wm { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; color:var(--cream); }
+
+  .star-row { position:absolute; left:80px; right:80px; top:220px; display:flex; gap:18px; align-items:center; color:var(--crimson); font-family:'Bowlby One SC'; font-size:34px; }
+  .star-row .ln { flex:1; height:1px; background: rgba(241,226,209,.3); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="radial"></div>
+    <div class="grid-bg"></div>
+
+    <div class="top-row">
+      <span><span class="ln" style="display:inline-block;vertical-align:middle;margin-right:14px;"></span>The movement, in numbers</span>
+      <span>2026 · Volume 01</span>
+    </div>
+
+    <div class="star-row">
+      <span>★</span><span class="ln"></span><span>★</span><span class="ln"></span><span>★</span>
+    </div>
+
+    <div class="label"><span class="dot"></span>Active members</div>
+
+    <div class="figure">42,150<span class="plus">+</span></div>
+
+    <div class="footer">
+      <p class="lede">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Neighbors organizing
+        across 120+ counties, one porch light at a time.
+      </p>
+      <div class="marks">
+        <div class="wm">VOX·AMERICA</div>
+        <div>Voice of the People</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

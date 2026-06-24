@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 04</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#541a1a; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden; color:var(--cream); background:var(--wine); }
+
+  .topbar { position:absolute; top:90px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:12px; letter-spacing:.4em; text-transform:uppercase; color: rgba(241,226,209,.78); }
+  .wm { font-family:'Bowlby One SC'; font-size:20px; letter-spacing:.04em; color:var(--cream); }
+
+  .quote-mark { position:absolute; top:200px; left:34px; font-family:'Bowlby One SC'; font-size:520px; line-height:1; color: var(--crimson); opacity:.2; }
+
+  .quote { position:absolute; left:120px; right:90px; top:400px; font-family:'Bowlby One SC'; font-size:90px; line-height:1.04; letter-spacing:-0.01em; color: var(--cream); max-width:880px; }
+  .quote em { font-style:normal; color: var(--crimson); }
+
+  .underline { position:absolute; left:120px; top:1280px; width:200px; height:2px; background: var(--crimson); }
+  .body { position:absolute; left:120px; right:90px; top:1330px; font-family:'Inter'; font-size:24px; line-height:1.55; color: rgba(241,226,209,.85); max-width:760px; }
+
+  .author { position:absolute; left:120px; bottom:280px; display:flex; align-items:center; gap:20px; }
+  .author .av { width:100px; height:100px; border-radius:999px; overflow:hidden; background:url('https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=400&auto=format&fit=crop') center/cover; border:1px solid rgba(241,226,209,.4); }
+  .author .info .name { font-family:'Bowlby One SC'; font-size:30px; color:var(--cream); line-height:1; }
+  .author .info .role { font-family:'Inter'; font-size:13px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.7); margin-top:8px; }
+
+  .footer { position:absolute; left:64px; right:64px; bottom:90px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.55); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>Voices · 04</div>
+    </div>
+
+    <div class="quote-mark">"</div>
+
+    <p class="quote">Lorem ipsum dolor sit amet, consectetur — <em>a place where my voice actually goes somewhere.</em> Not a slogan. A community.</p>
+
+    <div class="underline"></div>
+    <p class="body">
+      Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua — neighbors
+      organized, neighbors heard.
+    </p>
+
+    <div class="author">
+      <div class="av"></div>
+      <div class="info">
+        <div class="name">Major (Ret.) David W.</div>
+        <div class="role">Veteran · North Bend</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>The Voices Series</span>
+      <span>2026 · Volume IV</span>
+    </div>
+  </div>
+</body>
+</html>

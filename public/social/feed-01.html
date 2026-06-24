@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width: 1080px; height: 1080px; overflow: hidden; background: #f1e2d1; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; --ink:#1a0d0d; }
+  .bowlby { font-family: 'Bowlby One SC', system-ui, sans-serif; letter-spacing:-0.01em; }
+  .inter  { font-family: 'Inter', system-ui, sans-serif; }
+  .canvas { position: relative; width: 1080px; height: 1080px; background: #f1e2d1; overflow: hidden; }
+
+  .grain::after {
+    content:""; position:absolute; inset:0; pointer-events:none; opacity:.05; mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.33  0 0 0 0 0.1  0 0 0 0 0.1  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+  .brand { position:absolute; top:64px; left:64px; display:flex; align-items:center; gap:14px; color:var(--wine); }
+  .brand .dot { width:42px; height:42px; border-radius:999px; background:var(--wine); color:var(--cream); display:flex; align-items:center; justify-content:center; font-family:'Bowlby One SC'; font-size:18px; }
+  .brand .name { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; }
+  .brand .tag  { font-family:'Inter'; font-size:10px; letter-spacing:.36em; color:#54292a; }
+
+  .eyebrow { position:absolute; top:90px; right:64px; font-family:'Inter'; font-weight:500; font-size:11px; letter-spacing:.44em; text-transform:uppercase; color:var(--wine); display:flex; align-items:center; gap:14px; }
+  .eyebrow::before { content:""; width:54px; height:1px; background:var(--wine); opacity:.55; }
+
+  .stack { position:absolute; left:64px; top:250px; right:64px; font-family:'Bowlby One SC'; color:var(--wine); line-height:0.92; letter-spacing:-0.02em; }
+  .stack .l1 { font-size:200px; }
+  .stack .l2 { font-size:200px; }
+  .stack .l3 { font-size:200px; color:var(--crimson); }
+
+  .caption { position:absolute; left:64px; bottom:120px; max-width:540px; font-family:'Inter'; font-size:20px; line-height:1.55; color:#3a1e1e; }
+
+  .star { position:absolute; right:64px; bottom:96px; color:var(--crimson); font-family:'Bowlby One SC'; font-size:120px; line-height:1; }
+
+  .stamp { position:absolute; right:64px; top:50%; transform: translateY(-40%) rotate(8deg); width:200px; height:200px; border:2px solid var(--crimson); border-radius:999px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:var(--crimson); }
+  .stamp .est { font-family:'Inter'; font-weight:600; font-size:11px; letter-spacing:.36em; text-transform:uppercase; }
+  .stamp .yr  { font-family:'Bowlby One SC'; font-size:64px; line-height:1; margin-top:6px; }
+  .stamp .ttl { font-family:'Inter'; font-weight:500; font-size:11px; letter-spacing:.34em; text-transform:uppercase; margin-top:6px; }
+
+  .meta { position:absolute; right:64px; bottom:96px; font-family:'Inter'; font-size:11px; letter-spacing:.32em; text-transform:uppercase; color:#54292a; text-align:right; line-height:1.7; }
+
+  .corner { position:absolute; width:120px; height:120px; }
+  .corner.tl { top:48px; right:48px; }
+</style>
+</head>
+<body>
+  <div class="canvas grain">
+    <!-- Brand -->
+    <div class="brand">
+      <span class="dot">V</span>
+      <div>
+        <div class="name">VOX·AMERICA</div>
+        <div class="tag">VOICE OF THE PEOPLE</div>
+      </div>
+    </div>
+
+    <!-- Stamp accent -->
+    <div class="stamp">
+      <div class="est">Est.</div>
+      <div class="yr">1776</div>
+      <div class="ttl">Made in America</div>
+    </div>
+
+    <!-- Big typographic stack -->
+    <div class="stack">
+      <div class="l1">WE</div>
+      <div class="l2">ARE THE</div>
+      <div class="l3">VOICE.</div>
+    </div>
+
+    <!-- Caption -->
+    <p class="caption">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor —
+      neighbors, families, and small businesses, organized for the country we love.
+    </p>
+
+    <!-- Brand mark bottom right -->
+    <div class="meta">
+      Issue 01 · The Movement<br/>2026 cycle
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 04</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1080px; overflow:hidden; background:#541a1a; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1080px; overflow:hidden; background:#541a1a; color:var(--cream); }
+
+  /* Vertical photo strip on right */
+  .photo {
+    position:absolute; right:0; top:0; bottom:0; width:520px;
+    background-image:url('https://images.unsplash.com/photo-1583468982228-19f19164aee2?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover; background-position:center;
+  }
+  .photo::after {
+    content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(84,26,26,.4) 0%, rgba(14,6,6,.7) 100%);
+  }
+
+  .top-strip { position:absolute; top:64px; left:64px; right:584px; display:flex; align-items:center; justify-content:space-between; }
+  .wm { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; color:var(--cream); }
+  .top-strip .eyebrow { font-family:'Inter'; font-weight:500; font-size:11px; letter-spacing:.4em; text-transform:uppercase; color: rgba(241,226,209,.7); }
+
+  .number {
+    position:absolute; left:64px; top:200px; font-family:'Bowlby One SC'; font-size:300px; line-height:0.9;
+    color:var(--cream);
+  }
+  .number small {
+    display:block; font-size:34px; letter-spacing:.36em; color:rgba(241,226,209,.7); font-family:'Inter'; font-weight:500; margin-top:30px;
+  }
+
+  .title {
+    position:absolute; left:64px; bottom:280px; font-family:'Bowlby One SC'; font-size:130px; line-height:0.92;
+    color:var(--cream); max-width:500px;
+  }
+  .title em { font-style:normal; color: var(--crimson); display:block; }
+
+  .desc {
+    position:absolute; left:64px; bottom:140px; max-width:480px; font-family:'Inter'; font-size:18px; line-height:1.55; color: rgba(241,226,209,.85);
+  }
+  .footer-l { position:absolute; left:64px; bottom:64px; font-family:'Inter'; font-size:10px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.55); }
+
+  /* Photo caption */
+  .photo-caption {
+    position:absolute; right:64px; bottom:64px; max-width:380px; color:var(--cream);
+    font-family:'Inter'; font-size:11px; letter-spacing:.32em; text-transform:uppercase; line-height:1.7;
+  }
+  .photo-caption .label { color: var(--crimson); font-weight:600; display:block; margin-bottom:8px; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="photo"></div>
+
+    <div class="top-strip">
+      <div class="wm">VOX·AMERICA</div>
+      <div class="eyebrow">Platform · Issue 01</div>
+    </div>
+
+    <div class="number">01<small>The Priority Series</small></div>
+
+    <div class="title">Liberty,<em>first.</em></div>
+
+    <p class="desc">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. The Bill of Rights is the
+      floor, not the ceiling — we defend it in every county, without compromise.
+    </p>
+
+    <div class="footer-l">Constitutional Liberty · Volume I</div>
+
+    <div class="photo-caption">
+      <span class="label">A nation of laws</span>
+      Sed do eiusmod tempor incididunt.
+    </div>
+  </div>
+</body>
+</html>

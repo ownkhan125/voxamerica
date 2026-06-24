@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 08</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#541a1a; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden; background:#541a1a; color: var(--cream); }
+
+  .grid-bg { position:absolute; inset:0; opacity:.09; background-image: linear-gradient(rgba(241,226,209,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(241,226,209,.6) 1px, transparent 1px); background-size:108px 108px; pointer-events:none; }
+  .glow { position:absolute; inset:0; background: radial-gradient(circle at 50% 28%, rgba(241,226,209,.18), transparent 55%); pointer-events:none; }
+
+  .topbar { position:absolute; top:90px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:12px; letter-spacing:.4em; text-transform:uppercase; color: rgba(241,226,209,.78); }
+  .wm { font-family:'Bowlby One SC'; font-size:20px; letter-spacing:.04em; color:var(--cream); }
+
+  .eyebrow { position:absolute; left:0; right:0; top:280px; text-align:center; font-family:'Inter'; font-weight:500; font-size:18px; letter-spacing:.5em; text-transform:uppercase; color: var(--crimson); }
+  .eyebrow::before, .eyebrow::after { content:""; display:inline-block; width:60px; height:1px; background: rgba(241,226,209,.5); vertical-align:middle; margin:0 18px; }
+
+  .month { position:absolute; left:0; right:0; top:380px; text-align:center; font-family:'Bowlby One SC'; font-size:140px; line-height:1; color: var(--cream); letter-spacing:.04em; }
+  .day { position:absolute; left:0; right:0; top:520px; text-align:center; font-family:'Bowlby One SC'; font-size:540px; line-height:0.86; color: var(--cream); }
+
+  .title { position:absolute; left:64px; right:64px; top:1180px; text-align:center; font-family:'Bowlby One SC'; font-size:84px; line-height:1.04; color: var(--cream); letter-spacing:-0.01em; }
+  .title em { font-style:normal; color: var(--crimson); display:block; }
+
+  .grid-info { position:absolute; left:120px; right:120px; bottom:340px; display:grid; grid-template-columns:1fr 1fr; gap:24px 36px; font-family:'Inter'; font-size:20px; color: var(--cream); }
+  .grid-info .k { font-size:11px; letter-spacing:.32em; text-transform:uppercase; color: rgba(241,226,209,.65); }
+  .grid-info .v { margin-top:6px; font-weight:600; }
+
+  .footer { position:absolute; left:64px; right:64px; bottom:90px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.5); }
+  .stars { position:absolute; left:0; right:0; bottom:220px; text-align:center; color: var(--crimson); font-family:'Bowlby One SC'; font-size:38px; letter-spacing:.4em; }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="glow"></div>
+    <div class="grid-bg"></div>
+
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>Calendar · 08</div>
+    </div>
+
+    <div class="eyebrow">Mark the date</div>
+    <div class="month">AUG</div>
+    <div class="day">14</div>
+
+    <h1 class="title">Lincoln·Reagan<em>Annual Dinner.</em></h1>
+
+    <div class="grid-info">
+      <div><div class="k">Doors</div><div class="v">6:00 PM</div></div>
+      <div><div class="k">Venue</div><div class="v">The Mill Casino</div></div>
+      <div><div class="k">Attire</div><div class="v">Business · Patriotic</div></div>
+      <div><div class="k">City</div><div class="v">Charleston, OR</div></div>
+    </div>
+
+    <div class="stars">★ ★ ★</div>
+
+    <div class="footer">
+      <span>Signature Event · 2026</span>
+      <span>Voice of the People</span>
+    </div>
+  </div>
+</body>
+</html>

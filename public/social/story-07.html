@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 07</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#f1e2d1; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden; background:#f1e2d1; color:var(--wine); }
+
+  .topbar { position:absolute; top:90px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:12px; letter-spacing:.4em; text-transform:uppercase; color: var(--wine); }
+  .wm { font-family:'Bowlby One SC'; font-size:20px; letter-spacing:.04em; }
+
+  .title { position:absolute; left:64px; right:64px; top:200px; font-family:'Bowlby One SC'; font-size:90px; line-height:1.0; color: var(--wine); letter-spacing:-0.02em; }
+  .title em { font-style:normal; color: var(--crimson); display:block; }
+
+  .grid { position:absolute; left:64px; right:64px; top:480px; display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+  .tile { position:relative; height:380px; overflow:hidden; border-radius:8px; }
+  .tile img { width:100%; height:100%; object-fit:cover; display:block; }
+  .tile::after { content:""; position:absolute; inset:0; background: linear-gradient(180deg, transparent 55%, rgba(14,6,6,.7) 100%); }
+  .tile .cap { position:absolute; left:18px; bottom:14px; color:var(--cream); font-family:'Inter'; font-size:12px; letter-spacing:.3em; text-transform:uppercase; }
+  .tile.tall { grid-column: 1 / 3; height:500px; }
+
+  .body { position:absolute; left:64px; right:64px; bottom:280px; font-family:'Inter'; font-size:23px; line-height:1.55; color: #3a1e1e; max-width:920px; }
+  .stars { position:absolute; left:64px; bottom:200px; display:flex; gap:18px; color:var(--crimson); font-family:'Bowlby One SC'; font-size:34px; }
+  .footer { position:absolute; left:64px; right:64px; bottom:90px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: var(--wine); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div>From the Field · 07</div>
+    </div>
+
+    <h1 class="title">A week in the<em>movement.</em></h1>
+
+    <div class="grid">
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1200&auto=format&fit=crop" alt="" />
+        <div class="cap">Coquille · Mon</div>
+      </div>
+      <div class="tile">
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop" alt="" />
+        <div class="cap">North Bend · Wed</div>
+      </div>
+      <div class="tile tall">
+        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=1600&auto=format&fit=crop" alt="" />
+        <div class="cap">Charleston · Fri</div>
+      </div>
+    </div>
+
+    <p class="body">
+      Lorem ipsum dolor sit amet — five precincts, four field days, three town halls,
+      one community. Consectetur adipiscing.
+    </p>
+    <div class="stars">★ ★ ★</div>
+
+    <div class="footer">
+      <span>Weekly Field Report</span>
+      <span>2026 · Volume VII</span>
+    </div>
+  </div>
+</body>
+</html>

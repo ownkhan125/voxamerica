@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 06</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1080px; overflow:hidden; background:#f1e2d1; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1080px; overflow:hidden; }
+
+  .left { position:absolute; top:0; left:0; bottom:0; width:540px; background:var(--wine); color:var(--cream); }
+  .right { position:absolute; top:0; right:0; bottom:0; width:540px; background:var(--cream); color:var(--wine); }
+
+  .left .stars { position:absolute; top:64px; left:64px; right:64px; display:flex; gap:16px; align-items:center; color: var(--crimson); font-family:'Bowlby One SC'; font-size:30px; }
+  .left .stars .ln { flex:1; height:1px; background: rgba(241,226,209,.3); }
+
+  .left .month { position:absolute; left:64px; top:160px; font-family:'Bowlby One SC'; font-size:96px; line-height:0.95; }
+  .left .day   { position:absolute; left:64px; top:280px; font-family:'Bowlby One SC'; font-size:360px; line-height:0.85; }
+  .left .year  { position:absolute; left:64px; top:680px; font-family:'Inter'; font-weight:600; font-size:24px; letter-spacing:.36em; }
+  .left .wm    { position:absolute; left:64px; bottom:64px; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; opacity:.7; }
+  .left .wm strong { display:block; font-family:'Bowlby One SC'; font-size:16px; letter-spacing:.04em; color:var(--cream); margin-bottom:6px; opacity:1; }
+
+  .right .eyebrow { position:absolute; left:60px; top:90px; font-family:'Inter'; font-weight:500; font-size:11px; letter-spacing:.4em; text-transform:uppercase; color: var(--wine); display:flex; gap:14px; align-items:center; }
+  .right .eyebrow::before { content:""; width:36px; height:1px; background:var(--wine); }
+
+  .right .title { position:absolute; left:60px; top:200px; right:60px; font-family:'Bowlby One SC'; font-size:54px; line-height:1.02; color: var(--wine); letter-spacing:-0.01em; }
+  .right .title em { font-style:normal; color: var(--crimson); display:block; }
+
+  .right .meta-list { position:absolute; left:60px; right:60px; top:460px; display:flex; flex-direction:column; gap:0; font-family:'Inter'; font-size:18px; color: var(--wine); }
+  .right .meta-list li { display:flex; justify-content:space-between; align-items:center; padding:18px 0; border-top:1px solid rgba(84,26,26,.18); list-style:none; }
+  .right .meta-list li:last-child { border-bottom:1px solid rgba(84,26,26,.18); }
+  .right .meta-list .key { font-size:11px; letter-spacing:.34em; text-transform:uppercase; color:#54292a; }
+  .right .meta-list .val { font-weight:600; color:var(--wine); }
+
+  .right .accent { position:absolute; right:60px; bottom:64px; font-family:'Bowlby One SC'; font-size:54px; color: var(--crimson); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="left">
+      <div class="stars"><span>★</span><span class="ln"></span><span>★</span></div>
+      <div class="month">JUL</div>
+      <div class="day">04</div>
+      <div class="year">2026</div>
+      <div class="wm"><strong>VOX·AMERICA</strong>Voice of the People</div>
+    </div>
+
+    <div class="right">
+      <div class="eyebrow">Save the date</div>
+      <h1 class="title">Independence<em>Day Rally.</em></h1>
+      <ul class="meta-list">
+        <li><span class="key">Where</span><span class="val">Courthouse Plaza</span></li>
+        <li><span class="key">Doors</span><span class="val">6:30 PM</span></li>
+        <li><span class="key">Speakers</span><span class="val">Lorem · Ipsum · Dolor</span></li>
+        <li><span class="key">Attire</span><span class="val">Patriotic</span></li>
+      </ul>
+      <div class="accent">★</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Story 03</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1920px; overflow:hidden; background:#f1e2d1; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1920px; overflow:hidden; background:#f1e2d1; }
+
+  .photo {
+    position:absolute; top:0; left:0; right:0; height:1100px;
+    background-image:url('https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover; background-position:center;
+  }
+  .photo::after {
+    content:""; position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(14,6,6,.18) 0%, rgba(84,26,26,.28) 60%, rgba(241,226,209,1) 100%);
+  }
+
+  .chip { position:absolute; top:90px; left:64px; padding:12px 18px; border-radius:999px; background: rgba(241,226,209,.95); font-family:'Inter'; font-weight:600; font-size:12px; letter-spacing:.32em; text-transform:uppercase; color: var(--wine); display:inline-flex; align-items:center; gap:10px; }
+  .chip .dot { width:8px; height:8px; border-radius:999px; background:var(--crimson); }
+
+  .wm-top { position:absolute; top:108px; right:64px; font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; color:var(--cream); }
+
+  .photo-caption { position:absolute; left:64px; right:64px; top:680px; color:var(--cream); font-family:'Bowlby One SC'; font-size:120px; line-height:0.95; max-width:920px; text-shadow:0 6px 32px rgba(0,0,0,.5); }
+
+  .lower { position:absolute; left:64px; right:64px; bottom:0; height:880px; padding-top:60px; padding-bottom:90px; display:flex; flex-direction:column; }
+  .lower .eyebrow { font-family:'Inter'; font-size:12px; letter-spacing:.42em; text-transform:uppercase; color: var(--crimson); display:flex; gap:14px; align-items:center; }
+  .lower .eyebrow::before { content:""; width:48px; height:1px; background:var(--crimson); }
+
+  .month { position:absolute; left:64px; top:1130px; font-family:'Bowlby One SC'; font-size:96px; line-height:1; color: var(--wine); letter-spacing:-0.01em; }
+  .day { position:absolute; left:64px; top:1240px; font-family:'Bowlby One SC'; font-size:340px; line-height:0.85; color: var(--crimson); }
+
+  .details { position:absolute; left:550px; right:64px; top:1240px; font-family:'Inter'; font-size:22px; line-height:1.6; color:var(--wine); }
+  .details .row { display:flex; justify-content:space-between; padding:14px 0; border-bottom:1px solid rgba(84,26,26,.18); }
+  .details .row:first-child { border-top:1px solid rgba(84,26,26,.18); }
+  .details .k { text-transform:uppercase; font-size:11px; letter-spacing:.32em; color:#54292a; }
+  .details .v { font-weight:600; }
+
+  .body-bot { position:absolute; left:64px; right:64px; bottom:200px; font-family:'Inter'; font-size:22px; line-height:1.55; color:#3a1e1e; max-width:920px; }
+  .footer { position:absolute; left:64px; right:64px; bottom:90px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color:var(--wine); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="photo"></div>
+    <div class="chip"><span class="dot"></span>Save the date</div>
+    <div class="wm-top">VOX·AMERICA</div>
+
+    <div class="photo-caption">Independence<br/>Day Rally.</div>
+
+    <div class="month">JUL</div>
+    <div class="day">04</div>
+
+    <div class="details">
+      <div class="row"><span class="k">Where</span><span class="v">Courthouse Plaza</span></div>
+      <div class="row"><span class="k">Doors</span><span class="v">6:30 PM</span></div>
+      <div class="row"><span class="k">Speakers</span><span class="v">Lorem · Ipsum</span></div>
+    </div>
+
+    <p class="body-bot">
+      Sed do eiusmod tempor — bring the family, bring a neighbor. Live music,
+      local speakers, a renewed pledge to the country we love.
+    </p>
+
+    <div class="footer">
+      <span>Event · 03</span>
+      <span>2026 Cycle</span>
+    </div>
+  </div>
+</body>
+</html>

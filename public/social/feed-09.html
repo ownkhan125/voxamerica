@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1080" />
+<title>Vox America · Feed 09</title>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; }
+  html, body { width:1080px; height:1080px; overflow:hidden; background:#541a1a; }
+  :root { --crimson:#810b38; --cream:#f1e2d1; --tan:#dcc3aa; --wine:#541a1a; --noir:#0e0606; }
+  .canvas { position:relative; width:1080px; height:1080px; overflow:hidden; color:var(--cream); background:var(--wine); }
+
+  .topbar { position:absolute; top:64px; left:64px; right:64px; display:flex; justify-content:space-between; align-items:center; font-family:'Inter'; font-size:11px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.7); }
+  .wm { font-family:'Bowlby One SC'; font-size:18px; letter-spacing:.04em; color:var(--cream); }
+  .topbar .right { display:flex; gap:14px; align-items:center; }
+  .topbar .right .ln { width:48px; height:1px; background: rgba(241,226,209,.4); display:inline-block; }
+
+  .title { position:absolute; left:64px; right:64px; top:170px; font-family:'Bowlby One SC'; font-size:96px; line-height:0.96; color:var(--cream); }
+  .title em { font-style:normal; color: var(--crimson); display:block; }
+
+  .grid { position:absolute; left:64px; right:64px; bottom:240px; display:grid; grid-template-columns: 1fr 1fr 1fr; gap:20px; }
+  .cell { padding:28px 22px; border:1px solid rgba(241,226,209,.18); border-radius:20px; background: rgba(241,226,209,.04); overflow:hidden; }
+  .cell .num { font-family:'Bowlby One SC'; font-size:88px; line-height:1; color:var(--cream); }
+  .cell .num .plus { color: var(--crimson); }
+  .cell .label { margin-top:24px; font-family:'Inter'; font-size:11px; letter-spacing:.32em; text-transform:uppercase; color: rgba(241,226,209,.7); }
+  .cell .desc { margin-top:14px; font-family:'Inter'; font-size:14px; line-height:1.55; color: rgba(241,226,209,.8); }
+
+  .lede { position:absolute; left:64px; right:64px; bottom:120px; font-family:'Inter'; font-size:18px; color: rgba(241,226,209,.85); max-width:760px; }
+  .footer { position:absolute; left:64px; right:64px; bottom:60px; display:flex; justify-content:space-between; font-family:'Inter'; font-size:10px; letter-spacing:.36em; text-transform:uppercase; color: rgba(241,226,209,.55); }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="topbar">
+      <div class="wm">VOX·AMERICA</div>
+      <div class="right"><span class="ln"></span>Impact · No. 09</div>
+    </div>
+
+    <h1 class="title">Real numbers,<em>real neighbors.</em></h1>
+
+    <div class="grid">
+      <div class="cell">
+        <div class="num">42K<span class="plus">+</span></div>
+        <div class="label">Members</div>
+        <div class="desc">Lorem ipsum dolor sit amet.</div>
+      </div>
+      <div class="cell">
+        <div class="num">120<span class="plus">+</span></div>
+        <div class="label">Counties</div>
+        <div class="desc">Consectetur adipiscing elit.</div>
+      </div>
+      <div class="cell">
+        <div class="num">14K<span class="plus">+</span></div>
+        <div class="label">Service hours</div>
+        <div class="desc">Ut labore et dolore magna.</div>
+      </div>
+    </div>
+
+    <p class="lede">
+      Sed do eiusmod tempor incididunt — porch lights, town halls, and Saturday field
+      days adding up to something the country can feel.
+    </p>
+
+    <div class="footer">
+      <span>Impact Report · 2026</span>
+      <span>Voice of the People</span>
+    </div>
+  </div>
+</body>
+</html>
